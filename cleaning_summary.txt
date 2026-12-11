@@ -1,0 +1,48 @@
+
+MALL CUSTOMER SEGMENTATION - DATA CLEANING SUMMARY
+
+1. Dataset Information
+   Dataset: Mall Customer Segmentation
+   Original File: Mall_Customers.csv
+   Total Records: 200
+   Total Columns: 5
+
+2. Data Cleaning Operations
+
+   a) Missing Values:
+      Checked missing values using isnull().
+      No missing values were found.
+
+   b) Duplicate Records:
+      Checked duplicate rows using duplicated().
+      No duplicate records were found.
+
+   c) Text Standardization:
+      Standardized Gender values using strip() and title().
+      Existing values were already consistent.
+
+   d) Column Renaming:
+      Renamed all column headers into lowercase
+      format using underscores.
+
+   e) Data Types:
+      Verified and explicitly assigned appropriate
+      data types to all columns.
+
+3. Final Dataset Validation
+   Total Rows: 200
+   Total Columns: 5
+   Missing Values: 0
+   Duplicate Records: 0
+
+4. Output
+   Cleaned File: mall_customers_cleaned.csv
+
+5. Tools Used
+   Python
+   Pandas
+   Jupyter Notebook
+
+Conclusion:
+The dataset was inspected, cleaned and validated.
+The cleaned dataset is ready for further analysis.
